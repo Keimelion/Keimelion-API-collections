@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+info:
+  name: "Keimelion-API-Collection"
+  type: workspace
+
+collections:
+  - name: "Keimelion API"
+    path: "collections/Keimelion-API"
+
+specs:
+
+docs: ''

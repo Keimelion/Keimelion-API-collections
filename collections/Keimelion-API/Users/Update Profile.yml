@@ -1,0 +1,25 @@
+info:
+  name: Update Profile
+  type: http
+  seq: 2
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/v1/users/me"
+  auth:
+    type: bearer
+    bearer: "{{accessToken}}"
+  body:
+    type: json
+    json: |
+      {
+        "username": "newusername",
+        "avatarUrl": "https://example.com/avatar.png",
+        "isMarketingOptedIn": true
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

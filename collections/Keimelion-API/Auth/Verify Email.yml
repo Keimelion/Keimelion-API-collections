@@ -1,0 +1,21 @@
+info:
+  name: Verify Email
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/auth/verify-email"
+  auth: none
+  body:
+    type: json
+    json: |
+      {
+        "token": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
